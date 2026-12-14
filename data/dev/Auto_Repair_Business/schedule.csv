@@ -1,0 +1,20 @@
+record_type,work_date,job_ticket,customer_ref,employee,position,start_time,finish_time,service_bay,unpaid_min
+SHOP_SHIFT,2027-01-11,,,Diana Moss,Technician,08:00,16:00,,30
+SHOP_SHIFT,2027-01-11,,,Ken Ward,Technician,08:00,16:00,,30
+SHOP_SHIFT,2027-01-11,,,Sal Reed,Service Advisor,08:00,16:00,,30
+SHOP_SHIFT,2027-01-12,,,Diana Moss,Technician,08:00,16:00,,30
+SHOP_SHIFT,2027-01-12,,,Ken Ward,Technician,08:00,16:00,,30
+SHOP_SHIFT,2027-01-12,,,Sal Reed,Service Advisor,08:00,16:00,,30
+BAY_BOOKING,2027-01-12,AR-101,CAR-522,Ken Ward,,09:00,11:00,Bay 1,
+BAY_BOOKING,2027-01-12,AR-102,CAR-610,Diana Moss,,09:30,11:30,Bay 2,
+SHOP_SHIFT,2027-01-13,,,Diana Moss,Technician,08:00,16:00,,30
+SHOP_SHIFT,2027-01-13,,,Ken Ward,Technician,08:00,16:00,,30
+SHOP_SHIFT,2027-01-13,,,Sal Reed,Service Advisor,08:00,16:00,,30
+SHOP_SHIFT,2027-01-14,,,Diana Moss,Technician,08:00,16:00,,30
+SHOP_SHIFT,2027-01-14,,,Ken Ward,Technician,08:00,16:00,,30
+SHOP_SHIFT,2027-01-14,,,Sal Reed,Service Advisor,08:00,16:00,,30
+BAY_BOOKING,2027-01-14,AR-201,CAR-417,Diana Moss,,13:00,14:00,Bay 1,
+BAY_BOOKING,2027-01-14,AR-202,CAR-298,Ken Ward,,09:00,11:00,Bay 2,
+SHOP_SHIFT,2027-01-15,,,Diana Moss,Technician,08:00,16:00,,30
+SHOP_SHIFT,2027-01-15,,,Ken Ward,Technician,08:00,16:00,,30
+SHOP_SHIFT,2027-01-15,,,Sal Reed,Service Advisor,08:00,16:00,,30

@@ -1,0 +1,1303 @@
+{
+  "baseline": {
+    "shifts": [
+      {
+        "date": "2027-01-01",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "11:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-01",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "16:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-01",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "18:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-01",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "18:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-02",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-02",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-02",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-02",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-02",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-03",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "10:30",
+        "end": "16:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-03",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "11:00",
+        "end": "16:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-03",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-03",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "18:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-03",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "13:00",
+        "end": "18:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-04",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-04",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-04",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-04",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-05",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-05",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-05",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-05",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-06",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-06",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-06",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-06",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-07",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-07",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-07",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-07",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-08",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-08",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-08",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-08",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-08",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-09",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-09",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-09",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-09",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-09",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-10",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "10:30",
+        "end": "16:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-10",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "11:00",
+        "end": "16:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-10",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-10",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "18:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-10",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "13:00",
+        "end": "18:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-16",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-16",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-16",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-16",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-16",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-17",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "10:30",
+        "end": "16:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-17",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "11:00",
+        "end": "16:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-17",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-17",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "12:30",
+        "end": "18:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-17",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "13:00",
+        "end": "18:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-18",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-18",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-18",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-18",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-19",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-19",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-19",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-19",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-20",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-20",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-20",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-20",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-21",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-21",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-21",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-21",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-22",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-22",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-22",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-22",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-22",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-23",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-23",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-23",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-23",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-23",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-24",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "10:30",
+        "end": "16:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-24",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "11:00",
+        "end": "16:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-24",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-24",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "18:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-24",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "13:00",
+        "end": "18:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-25",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-25",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-25",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-25",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-26",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-26",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-26",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-26",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-27",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-27",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-27",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-27",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-28",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-28",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-28",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-28",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-29",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-29",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-29",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-29",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-29",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-30",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "09:30",
+        "end": "17:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-30",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "10:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-30",
+        "employee": "Taylor Brooks",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-30",
+        "employee": "Jordan Lee",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "20:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-30",
+        "employee": "Riley Chen",
+        "role": "Sales Associate",
+        "start": "14:00",
+        "end": "20:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-31",
+        "employee": "Maya Patel",
+        "role": "Store Manager",
+        "start": "10:30",
+        "end": "16:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-31",
+        "employee": "Casey Wilson",
+        "role": "Sales Associate",
+        "start": "11:00",
+        "end": "16:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-31",
+        "employee": "Morgan Davis",
+        "role": "Sales Associate",
+        "start": "12:00",
+        "end": "17:00",
+        "unpaid_break": 0,
+        "location": ""
+      },
+      {
+        "date": "2027-01-31",
+        "employee": "Sofia Ramirez",
+        "role": "Shift Lead",
+        "start": "12:30",
+        "end": "18:30",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-31",
+        "employee": "Alex Nguyen",
+        "role": "Sales Associate",
+        "start": "13:00",
+        "end": "18:00",
+        "unpaid_break": 0,
+        "location": ""
+      }
+    ],
+    "bookings": []
+  },
+  "tasks": [
+    {
+      "id": "saturday-callout",
+      "prompt": "Sofia Ramirez just called out for Saturday, January 16, 2027. Jordan Lee can work that morning, but he can't close. Sofia is available again on Sunday. We need a manager or shift lead for both opening and closing, and nobody can go over 40 paid hours in any seven-day period. Can you sort out weekend coverage?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-15",
+          "2027-01-16",
+          "2027-01-17"
+        ],
+        "roles": [
+          "Store Manager",
+          "Shift Lead"
+        ]
+      },
+      "unavailable": [
+        {
+          "employee": "Sofia Ramirez",
+          "start": "2027-01-16T00:00",
+          "end": "2027-01-16T23:59"
+        },
+        {
+          "employee": "Jordan Lee",
+          "start": "2027-01-16T17:30",
+          "end": "2027-01-16T23:59"
+        }
+      ],
+      "booking_edit_ids": [],
+      "booking_requirements": {},
+      "extra_coverage": []
+    },
+    {
+      "id": "promotion-close",
+      "prompt": "Riley Chen needs to leave by 5 p.m. on Friday, January 22. The promotion is running until closing and I need a sales associate on the floor all the way through 8 p.m. Can you fix Friday's floor coverage?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-22"
+        ],
+        "roles": [
+          "Sales Associate"
+        ]
+      },
+      "unavailable": [
+        {
+          "employee": "Riley Chen",
+          "start": "2027-01-22T17:00",
+          "end": "2027-01-22T23:59"
+        }
+      ],
+      "booking_edit_ids": [],
+      "booking_requirements": {},
+      "extra_coverage": []
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "business": "Fitness Studio",
+  "notes": [
+    "Mobility sessions require Mira or Tess. Pilates sessions require Owen.",
+    "A class needs an instructor on duty and exclusive use of its studio.",
+    "Availability is the window a person can work; the published schedule gives their assigned hours."
+  ],
+  "staff": {
+    "Mira Hale": {
+      "roles": [
+        "Instructor"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ]
+      }
+    },
+    "Owen Reyes": {
+      "roles": [
+        "Instructor"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "10:00",
+            "18:30"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "10:00",
+            "18:30"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "10:00",
+            "18:30"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "10:00",
+            "18:30"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "10:00",
+            "18:30"
+          ]
+        ]
+      }
+    },
+    "Ada Wells": {
+      "roles": [
+        "Check-in"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ]
+      }
+    },
+    "Tess Lane": {
+      "roles": [
+        "Instructor"
+      ],
+      "availability": {
+        "2027-01-12": [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ]
+      }
+    }
+  },
+  "coverage": [
+    {
+      "label": "instructor",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Instructor"
+      ],
+      "start": "08:00",
+      "end": "18:00",
+      "minimum": 1
+    },
+    {
+      "label": "check-in",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Check-in"
+      ],
+      "start": "08:00",
+      "end": "15:00",
+      "minimum": 1
+    }
+  ],
+  "shift_locations": [
+    ""
+  ],
+  "max_paid_minutes_7_days": 2400,
+  "unpaid_break_policy": {
+    "threshold_minutes": 300,
+    "unpaid_minutes": 30
+  },
+  "booking_policies": {
+    "FS-101": {
+      "eligible_staff": [
+        "Mira Hale",
+        "Tess Lane"
+      ],
+      "eligible_locations": [
+        "Studio A",
+        "Studio B"
+      ]
+    },
+    "FS-102": {
+      "eligible_staff": [
+        "Mira Hale",
+        "Tess Lane"
+      ],
+      "eligible_locations": [
+        "Studio A",
+        "Studio B"
+      ]
+    },
+    "FS-103": {
+      "eligible_staff": [
+        "Mira Hale",
+        "Tess Lane"
+      ],
+      "eligible_locations": [
+        "Studio A",
+        "Studio B"
+      ]
+    },
+    "FS-104": {
+      "eligible_staff": [
+        "Mira Hale",
+        "Tess Lane"
+      ],
+      "eligible_locations": [
+        "Studio A",
+        "Studio B"
+      ]
+    },
+    "FS-105": {
+      "eligible_staff": [
+        "Mira Hale",
+        "Tess Lane"
+      ],
+      "eligible_locations": [
+        "Studio A",
+        "Studio B"
+      ]
+    },
+    "FS-201": {
+      "eligible_staff": [
+        "Owen Reyes"
+      ],
+      "eligible_locations": [
+        "Studio A",
+        "Studio B"
+      ]
+    },
+    "FS-202": {
+      "eligible_staff": [
+        "Owen Reyes"
+      ],
+      "eligible_locations": [
+        "Studio A",
+        "Studio B"
+      ]
+    },
+    "FS-203": {
+      "eligible_staff": [
+        "Owen Reyes"
+      ],
+      "eligible_locations": [
+        "Studio A",
+        "Studio B"
+      ]
+    },
+    "FS-204": {
+      "eligible_staff": [
+        "Owen Reyes"
+      ],
+      "eligible_locations": [
+        "Studio A",
+        "Studio B"
+      ]
+    },
+    "FS-205": {
+      "eligible_staff": [
+        "Owen Reyes"
+      ],
+      "eligible_locations": [
+        "Studio A",
+        "Studio B"
+      ]
+    }
+  }
+}

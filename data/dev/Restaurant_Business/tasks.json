@@ -1,0 +1,240 @@
+{
+  "baseline": {
+    "shifts": [
+      {
+        "date": "2027-01-11",
+        "employee": "Remy Diaz",
+        "role": "Cook",
+        "start": "10:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Asha Green",
+        "role": "Cook",
+        "start": "14:00",
+        "end": "22:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Gwen Wu",
+        "role": "Server",
+        "start": "11:00",
+        "end": "19:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Finn Shaw",
+        "role": "Server",
+        "start": "14:00",
+        "end": "22:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Remy Diaz",
+        "role": "Cook",
+        "start": "10:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Asha Green",
+        "role": "Cook",
+        "start": "14:00",
+        "end": "22:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Gwen Wu",
+        "role": "Server",
+        "start": "11:00",
+        "end": "19:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Finn Shaw",
+        "role": "Server",
+        "start": "14:00",
+        "end": "22:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Remy Diaz",
+        "role": "Cook",
+        "start": "10:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Asha Green",
+        "role": "Cook",
+        "start": "14:00",
+        "end": "22:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Gwen Wu",
+        "role": "Server",
+        "start": "11:00",
+        "end": "19:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Finn Shaw",
+        "role": "Server",
+        "start": "14:00",
+        "end": "22:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Remy Diaz",
+        "role": "Cook",
+        "start": "10:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Asha Green",
+        "role": "Cook",
+        "start": "14:00",
+        "end": "22:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Gwen Wu",
+        "role": "Server",
+        "start": "11:00",
+        "end": "19:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Finn Shaw",
+        "role": "Server",
+        "start": "14:00",
+        "end": "22:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Remy Diaz",
+        "role": "Cook",
+        "start": "10:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Asha Green",
+        "role": "Cook",
+        "start": "14:00",
+        "end": "22:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Gwen Wu",
+        "role": "Server",
+        "start": "11:00",
+        "end": "19:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Finn Shaw",
+        "role": "Server",
+        "start": "14:00",
+        "end": "22:00",
+        "unpaid_break": 30,
+        "location": ""
+      }
+    ],
+    "bookings": []
+  },
+  "tasks": [
+    {
+      "id": "closing-cook-callout",
+      "prompt": "Asha Green called out Tuesday, January 12. We have a full dinner service and need a cook through 10 p.m. Can you cover the kitchen?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-12"
+        ],
+        "roles": [
+          "Cook"
+        ]
+      },
+      "unavailable": [
+        {
+          "employee": "Asha Green",
+          "start": "2027-01-12T00:00",
+          "end": "2027-01-12T23:59"
+        }
+      ],
+      "booking_edit_ids": [],
+      "booking_requirements": {},
+      "extra_coverage": []
+    },
+    {
+      "id": "private-dinner",
+      "prompt": "A private group joined Friday service on January 15. I need two servers on the floor from 5 to 8 p.m., and regular closing coverage still matters. Can you update the rota?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-15"
+        ],
+        "roles": [
+          "Server"
+        ]
+      },
+      "unavailable": [],
+      "booking_edit_ids": [],
+      "booking_requirements": {},
+      "extra_coverage": [
+        {
+          "label": "private dinner",
+          "dates": [
+            "2027-01-15"
+          ],
+          "roles": [
+            "Server"
+          ],
+          "start": "17:00",
+          "end": "20:00",
+          "minimum": 2
+        }
+      ]
+    }
+  ]
+}

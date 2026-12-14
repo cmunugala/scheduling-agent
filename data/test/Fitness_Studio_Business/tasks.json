@@ -1,0 +1,273 @@
+{
+  "baseline": {
+    "shifts": [
+      {
+        "date": "2027-01-11",
+        "employee": "Mira Hale",
+        "role": "Instructor",
+        "start": "08:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Owen Reyes",
+        "role": "Instructor",
+        "start": "11:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Ada Wells",
+        "role": "Check-in",
+        "start": "08:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Mira Hale",
+        "role": "Instructor",
+        "start": "08:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Owen Reyes",
+        "role": "Instructor",
+        "start": "11:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Ada Wells",
+        "role": "Check-in",
+        "start": "08:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Mira Hale",
+        "role": "Instructor",
+        "start": "08:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Owen Reyes",
+        "role": "Instructor",
+        "start": "11:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Ada Wells",
+        "role": "Check-in",
+        "start": "08:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Mira Hale",
+        "role": "Instructor",
+        "start": "08:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Owen Reyes",
+        "role": "Instructor",
+        "start": "11:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Ada Wells",
+        "role": "Check-in",
+        "start": "08:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Mira Hale",
+        "role": "Instructor",
+        "start": "08:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Owen Reyes",
+        "role": "Instructor",
+        "start": "11:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Ada Wells",
+        "role": "Check-in",
+        "start": "08:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      }
+    ],
+    "bookings": [
+      {
+        "id": "FS-101",
+        "client": "Mobility",
+        "staff": "Mira Hale",
+        "location": "Studio A",
+        "start": "2027-01-11T09:00",
+        "end": "2027-01-11T09:45"
+      },
+      {
+        "id": "FS-102",
+        "client": "Mobility",
+        "staff": "Mira Hale",
+        "location": "Studio A",
+        "start": "2027-01-12T09:00",
+        "end": "2027-01-12T09:45"
+      },
+      {
+        "id": "FS-103",
+        "client": "Mobility",
+        "staff": "Mira Hale",
+        "location": "Studio A",
+        "start": "2027-01-13T09:00",
+        "end": "2027-01-13T09:45"
+      },
+      {
+        "id": "FS-104",
+        "client": "Mobility",
+        "staff": "Mira Hale",
+        "location": "Studio A",
+        "start": "2027-01-14T09:00",
+        "end": "2027-01-14T09:45"
+      },
+      {
+        "id": "FS-105",
+        "client": "Mobility",
+        "staff": "Mira Hale",
+        "location": "Studio A",
+        "start": "2027-01-15T09:00",
+        "end": "2027-01-15T09:45"
+      },
+      {
+        "id": "FS-201",
+        "client": "Pilates",
+        "staff": "Owen Reyes",
+        "location": "Studio B",
+        "start": "2027-01-11T13:00",
+        "end": "2027-01-11T14:00"
+      },
+      {
+        "id": "FS-202",
+        "client": "Pilates",
+        "staff": "Owen Reyes",
+        "location": "Studio B",
+        "start": "2027-01-12T13:00",
+        "end": "2027-01-12T14:00"
+      },
+      {
+        "id": "FS-203",
+        "client": "Pilates",
+        "staff": "Owen Reyes",
+        "location": "Studio B",
+        "start": "2027-01-13T13:00",
+        "end": "2027-01-13T14:00"
+      },
+      {
+        "id": "FS-204",
+        "client": "Pilates",
+        "staff": "Owen Reyes",
+        "location": "Studio B",
+        "start": "2027-01-14T13:00",
+        "end": "2027-01-14T14:00"
+      },
+      {
+        "id": "FS-205",
+        "client": "Pilates",
+        "staff": "Owen Reyes",
+        "location": "Studio B",
+        "start": "2027-01-15T13:00",
+        "end": "2027-01-15T14:00"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "mobility-instructor-callout",
+      "prompt": "Mira Hale called out Tuesday, January 12. The 9 a.m. Mobility class was already announced and I'd like to keep it on time. Can you cover the class and morning shift?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-12"
+        ],
+        "roles": [
+          "Instructor"
+        ]
+      },
+      "unavailable": [
+        {
+          "employee": "Mira Hale",
+          "start": "2027-01-12T00:00",
+          "end": "2027-01-12T23:59"
+        }
+      ],
+      "booking_edit_ids": [
+        "FS-102"
+      ],
+      "booking_requirements": {
+        "FS-102": {
+          "earliest_start": "2027-01-12T09:00",
+          "latest_end": "2027-01-12T09:45"
+        }
+      },
+      "extra_coverage": []
+    },
+    {
+      "id": "pilates-room-change",
+      "prompt": "The speakers in Studio B are being worked on during Pilates on Thursday, January 14. Studio A is free that afternoon. Can you move the 1 p.m. class to Studio A at the same time?",
+      "shift_edit_scope": {
+        "dates": []
+      },
+      "unavailable": [],
+      "booking_edit_ids": [
+        "FS-204"
+      ],
+      "booking_requirements": {
+        "FS-204": {
+          "earliest_start": "2027-01-14T13:00",
+          "latest_end": "2027-01-14T14:00",
+          "location": "Studio A"
+        }
+      },
+      "extra_coverage": []
+    }
+  ]
+}

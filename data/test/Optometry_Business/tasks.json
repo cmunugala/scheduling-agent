@@ -1,0 +1,224 @@
+{
+  "baseline": {
+    "shifts": [
+      {
+        "date": "2027-01-11",
+        "employee": "Dr. Liv Howe",
+        "role": "Optometrist",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Dr. Ezra Bell",
+        "role": "Optometrist",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Mae Sage",
+        "role": "Optical Assistant",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Dr. Liv Howe",
+        "role": "Optometrist",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Dr. Ezra Bell",
+        "role": "Optometrist",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Mae Sage",
+        "role": "Optical Assistant",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Dr. Liv Howe",
+        "role": "Optometrist",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Dr. Ezra Bell",
+        "role": "Optometrist",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Mae Sage",
+        "role": "Optical Assistant",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Dr. Liv Howe",
+        "role": "Optometrist",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Dr. Ezra Bell",
+        "role": "Optometrist",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Mae Sage",
+        "role": "Optical Assistant",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Dr. Liv Howe",
+        "role": "Optometrist",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Dr. Ezra Bell",
+        "role": "Optometrist",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Mae Sage",
+        "role": "Optical Assistant",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      }
+    ],
+    "bookings": [
+      {
+        "id": "OP-101",
+        "client": "E-201",
+        "staff": "Dr. Liv Howe",
+        "location": "Exam A",
+        "start": "2027-01-12T10:00",
+        "end": "2027-01-12T10:45"
+      },
+      {
+        "id": "OP-102",
+        "client": "E-202",
+        "staff": "Dr. Ezra Bell",
+        "location": "Exam B",
+        "start": "2027-01-12T10:00",
+        "end": "2027-01-12T10:30"
+      },
+      {
+        "id": "OP-201",
+        "client": "E-106",
+        "staff": "Dr. Ezra Bell",
+        "location": "Exam B",
+        "start": "2027-01-13T11:00",
+        "end": "2027-01-13T11:30"
+      },
+      {
+        "id": "OP-202",
+        "client": "E-107",
+        "staff": "Dr. Liv Howe",
+        "location": "Exam A",
+        "start": "2027-01-13T15:00",
+        "end": "2027-01-13T15:30"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "optometrist-callout",
+      "prompt": "Dr. Liv Howe called out Tuesday, January 12. E-201 already confirmed their 10 a.m. exam and can only come at that time. Can you keep the exam and staff both providers' coverage?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-12"
+        ],
+        "roles": [
+          "Optometrist"
+        ]
+      },
+      "unavailable": [
+        {
+          "employee": "Dr. Liv Howe",
+          "start": "2027-01-12T00:00",
+          "end": "2027-01-12T23:59"
+        }
+      ],
+      "booking_edit_ids": [
+        "OP-101"
+      ],
+      "booking_requirements": {
+        "OP-101": {
+          "earliest_start": "2027-01-12T10:00",
+          "latest_end": "2027-01-12T10:45"
+        }
+      },
+      "extra_coverage": []
+    },
+    {
+      "id": "after-school-exam",
+      "prompt": "E-106 can't leave school early Wednesday, January 13. They can come only from 3 to 3:30 p.m. Can you move OP-201 into that window?",
+      "shift_edit_scope": {
+        "dates": []
+      },
+      "unavailable": [],
+      "booking_edit_ids": [
+        "OP-201"
+      ],
+      "booking_requirements": {
+        "OP-201": {
+          "earliest_start": "2027-01-13T15:00",
+          "latest_end": "2027-01-13T15:30"
+        }
+      },
+      "extra_coverage": []
+    }
+  ]
+}

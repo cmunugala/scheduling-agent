@@ -1,0 +1,215 @@
+{
+  "business": "Auto Repair",
+  "notes": [
+    "AR-101 is hybrid work. Ken and Jade are qualified for this ticket.",
+    "One booking per service bay at any given time."
+  ],
+  "staff": {
+    "Diana Moss": {
+      "roles": [
+        "Technician"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      }
+    },
+    "Ken Ward": {
+      "roles": [
+        "Technician"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      }
+    },
+    "Sal Reed": {
+      "roles": [
+        "Service Advisor"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      }
+    },
+    "Jade Owen": {
+      "roles": [
+        "Technician"
+      ],
+      "availability": {
+        "2027-01-12": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      }
+    }
+  },
+  "coverage": [
+    {
+      "label": "shop technicians",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Technician"
+      ],
+      "start": "08:00",
+      "end": "16:00",
+      "minimum": 2
+    },
+    {
+      "label": "service desk",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Service Advisor"
+      ],
+      "start": "08:00",
+      "end": "16:00",
+      "minimum": 1
+    }
+  ],
+  "shift_locations": [
+    ""
+  ],
+  "max_paid_minutes_7_days": 2400,
+  "unpaid_break_policy": {
+    "threshold_minutes": 300,
+    "unpaid_minutes": 30
+  },
+  "booking_policies": {
+    "AR-101": {
+      "eligible_staff": [
+        "Ken Ward",
+        "Jade Owen"
+      ],
+      "eligible_locations": [
+        "Bay 1",
+        "Bay 2"
+      ]
+    },
+    "AR-102": {
+      "eligible_staff": [
+        "Diana Moss"
+      ],
+      "eligible_locations": [
+        "Bay 1",
+        "Bay 2"
+      ]
+    },
+    "AR-201": {
+      "eligible_staff": [
+        "Diana Moss"
+      ],
+      "eligible_locations": [
+        "Bay 1",
+        "Bay 2"
+      ]
+    },
+    "AR-202": {
+      "eligible_staff": [
+        "Ken Ward",
+        "Jade Owen"
+      ],
+      "eligible_locations": [
+        "Bay 1",
+        "Bay 2"
+      ]
+    }
+  }
+}

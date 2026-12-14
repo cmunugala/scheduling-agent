@@ -1,0 +1,182 @@
+{
+  "business": "Hotel",
+  "notes": [
+    "The front-desk board covers staffed reception hours. The duty manager is a distinct role.",
+    "Groups typically check in during the late-afternoon overlap.",
+    "Availability is the window a person can work; the published schedule gives their assigned hours."
+  ],
+  "staff": {
+    "Nora Blake": {
+      "roles": [
+        "Front Desk"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "06:30",
+            "15:30"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "06:30",
+            "15:30"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "06:30",
+            "15:30"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "06:30",
+            "15:30"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "06:30",
+            "15:30"
+          ]
+        ]
+      }
+    },
+    "Ivy Grant": {
+      "roles": [
+        "Front Desk"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "14:00",
+            "23:30"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "14:00",
+            "23:30"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "14:00",
+            "23:30"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "14:00",
+            "23:30"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "14:00",
+            "23:30"
+          ]
+        ]
+      }
+    },
+    "Ben Moss": {
+      "roles": [
+        "Duty Manager"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "09:30",
+            "18:30"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "09:30",
+            "18:30"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "09:30",
+            "18:30"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "09:30",
+            "18:30"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "09:30",
+            "18:30"
+          ]
+        ]
+      }
+    },
+    "Iris Dunn": {
+      "roles": [
+        "Front Desk"
+      ],
+      "availability": {
+        "2027-01-12": [
+          [
+            "15:00",
+            "23:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "16:00",
+            "18:00"
+          ]
+        ]
+      }
+    }
+  },
+  "coverage": [
+    {
+      "label": "front desk",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Front Desk"
+      ],
+      "start": "07:00",
+      "end": "23:00",
+      "minimum": 1
+    },
+    {
+      "label": "duty manager",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Duty Manager"
+      ],
+      "start": "10:00",
+      "end": "18:00",
+      "minimum": 1
+    }
+  ],
+  "shift_locations": [
+    ""
+  ],
+  "max_paid_minutes_7_days": 2400,
+  "unpaid_break_policy": {
+    "threshold_minutes": 300,
+    "unpaid_minutes": 30
+  }
+}

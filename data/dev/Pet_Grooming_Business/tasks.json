@@ -1,0 +1,224 @@
+{
+  "baseline": {
+    "shifts": [
+      {
+        "date": "2027-01-11",
+        "employee": "Amina Cole",
+        "role": "Groomer",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Eli Ford",
+        "role": "Groomer",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Greta Nash",
+        "role": "Reception",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Amina Cole",
+        "role": "Groomer",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Eli Ford",
+        "role": "Groomer",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Greta Nash",
+        "role": "Reception",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Amina Cole",
+        "role": "Groomer",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Eli Ford",
+        "role": "Groomer",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Greta Nash",
+        "role": "Reception",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Amina Cole",
+        "role": "Groomer",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Eli Ford",
+        "role": "Groomer",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Greta Nash",
+        "role": "Reception",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Amina Cole",
+        "role": "Groomer",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Eli Ford",
+        "role": "Groomer",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Greta Nash",
+        "role": "Reception",
+        "start": "09:00",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      }
+    ],
+    "bookings": [
+      {
+        "id": "PG-101",
+        "client": "PET-MILO",
+        "staff": "Amina Cole",
+        "location": "Station A",
+        "start": "2027-01-12T10:00",
+        "end": "2027-01-12T11:00"
+      },
+      {
+        "id": "PG-102",
+        "client": "PET-JUNE",
+        "staff": "Eli Ford",
+        "location": "Station B",
+        "start": "2027-01-12T10:00",
+        "end": "2027-01-12T10:45"
+      },
+      {
+        "id": "PG-201",
+        "client": "PET-ASH",
+        "staff": "Amina Cole",
+        "location": "Station A",
+        "start": "2027-01-14T11:00",
+        "end": "2027-01-14T12:00"
+      },
+      {
+        "id": "PG-202",
+        "client": "PET-PIP",
+        "staff": "Eli Ford",
+        "location": "Station B",
+        "start": "2027-01-14T14:00",
+        "end": "2027-01-14T15:00"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "groomer-callout",
+      "prompt": "Amina Cole called out Tuesday, January 12. Milo still needs the 10 a.m. appointment, and I need two groomers for the day. Can you cover both?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-12"
+        ],
+        "roles": [
+          "Groomer"
+        ]
+      },
+      "unavailable": [
+        {
+          "employee": "Amina Cole",
+          "start": "2027-01-12T00:00",
+          "end": "2027-01-12T23:59"
+        }
+      ],
+      "booking_edit_ids": [
+        "PG-101"
+      ],
+      "booking_requirements": {
+        "PG-101": {
+          "earliest_start": "2027-01-12T10:00",
+          "latest_end": "2027-01-12T11:00"
+        }
+      },
+      "extra_coverage": []
+    },
+    {
+      "id": "nervous-dog-quiet-slot",
+      "prompt": "Ash's owner asked to move Thursday's PG-201 appointment into the quiet 2–3 p.m. window on January 14. Ash does best with Amina. Can you move the booking?",
+      "shift_edit_scope": {
+        "dates": []
+      },
+      "unavailable": [],
+      "booking_edit_ids": [
+        "PG-201"
+      ],
+      "booking_requirements": {
+        "PG-201": {
+          "earliest_start": "2027-01-14T14:00",
+          "latest_end": "2027-01-14T15:00"
+        }
+      },
+      "extra_coverage": []
+    }
+  ]
+}

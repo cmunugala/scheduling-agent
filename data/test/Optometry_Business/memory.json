@@ -1,0 +1,242 @@
+{
+  "business": "Optometry",
+  "notes": [
+    "Keep same-day visits when a qualified clinician on the patient's plan is available.",
+    "Each exam room and optometrist can host one visit at a time."
+  ],
+  "staff": {
+    "Dr. Liv Howe": {
+      "roles": [
+        "Optometrist"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      }
+    },
+    "Dr. Ezra Bell": {
+      "roles": [
+        "Optometrist"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      }
+    },
+    "Mae Sage": {
+      "roles": [
+        "Optical Assistant"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      }
+    },
+    "Dr. Ren Price": {
+      "roles": [
+        "Optometrist"
+      ],
+      "availability": {
+        "2027-01-12": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      }
+    }
+  },
+  "coverage": [
+    {
+      "label": "optometrists",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Optometrist"
+      ],
+      "start": "09:00",
+      "end": "17:00",
+      "minimum": 2
+    },
+    {
+      "label": "optical assistant",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Optical Assistant"
+      ],
+      "start": "09:00",
+      "end": "17:00",
+      "minimum": 1
+    }
+  ],
+  "shift_locations": [
+    ""
+  ],
+  "max_paid_minutes_7_days": 2400,
+  "unpaid_break_policy": {
+    "threshold_minutes": 300,
+    "unpaid_minutes": 30
+  },
+  "insurance_plans": {
+    "Cedar Vision": [
+      "Dr. Liv Howe",
+      "Dr. Ren Price"
+    ],
+    "Vista Choice": [
+      "Dr. Liv Howe",
+      "Dr. Ezra Bell",
+      "Dr. Ren Price"
+    ]
+  },
+  "clients": {
+    "E-201": {
+      "insurance_plan": "Cedar Vision",
+      "preferred_staff": "Dr. Liv Howe"
+    },
+    "E-106": {
+      "insurance_plan": "Vista Choice",
+      "preferred_staff": "Dr. Ezra Bell"
+    }
+  },
+  "booking_policies": {
+    "OP-101": {
+      "eligible_staff": [
+        "Dr. Liv Howe",
+        "Dr. Ezra Bell",
+        "Dr. Ren Price"
+      ],
+      "eligible_locations": [
+        "Exam A",
+        "Exam B"
+      ]
+    },
+    "OP-102": {
+      "eligible_staff": [
+        "Dr. Liv Howe",
+        "Dr. Ezra Bell",
+        "Dr. Ren Price"
+      ],
+      "eligible_locations": [
+        "Exam A",
+        "Exam B"
+      ]
+    },
+    "OP-201": {
+      "eligible_staff": [
+        "Dr. Liv Howe",
+        "Dr. Ezra Bell",
+        "Dr. Ren Price"
+      ],
+      "eligible_locations": [
+        "Exam A",
+        "Exam B"
+      ]
+    },
+    "OP-202": {
+      "eligible_staff": [
+        "Dr. Liv Howe",
+        "Dr. Ezra Bell",
+        "Dr. Ren Price"
+      ],
+      "eligible_locations": [
+        "Exam A",
+        "Exam B"
+      ]
+    }
+  }
+}

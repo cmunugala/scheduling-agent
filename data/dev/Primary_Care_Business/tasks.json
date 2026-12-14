@@ -1,0 +1,285 @@
+{
+  "baseline": {
+    "shifts": [
+      {
+        "date": "2027-01-11",
+        "employee": "Dr. Mina Shah",
+        "role": "Physician",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Dr. Avery Brooks",
+        "role": "Physician",
+        "start": "09:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Kira James",
+        "role": "Medical Assistant",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Jo Lin",
+        "role": "Front Desk",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Dr. Mina Shah",
+        "role": "Physician",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Dr. Avery Brooks",
+        "role": "Physician",
+        "start": "09:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Kira James",
+        "role": "Medical Assistant",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Jo Lin",
+        "role": "Front Desk",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Dr. Mina Shah",
+        "role": "Physician",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Dr. Avery Brooks",
+        "role": "Physician",
+        "start": "09:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Kira James",
+        "role": "Medical Assistant",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Jo Lin",
+        "role": "Front Desk",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Dr. Mina Shah",
+        "role": "Physician",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Dr. Avery Brooks",
+        "role": "Physician",
+        "start": "09:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Kira James",
+        "role": "Medical Assistant",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Jo Lin",
+        "role": "Front Desk",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Dr. Mina Shah",
+        "role": "Physician",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Dr. Avery Brooks",
+        "role": "Physician",
+        "start": "09:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Kira James",
+        "role": "Medical Assistant",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Jo Lin",
+        "role": "Front Desk",
+        "start": "08:30",
+        "end": "17:00",
+        "unpaid_break": 30,
+        "location": ""
+      }
+    ],
+    "bookings": [
+      {
+        "id": "PC-101",
+        "client": "P-101",
+        "staff": "Dr. Mina Shah",
+        "location": "Exam 1",
+        "start": "2027-01-12T09:30",
+        "end": "2027-01-12T10:00"
+      },
+      {
+        "id": "PC-102",
+        "client": "P-102",
+        "staff": "Dr. Avery Brooks",
+        "location": "Exam 2",
+        "start": "2027-01-12T11:00",
+        "end": "2027-01-12T11:30"
+      },
+      {
+        "id": "PC-110",
+        "client": "P-105",
+        "staff": "Dr. Mina Shah",
+        "location": "Exam 1",
+        "start": "2027-01-11T10:00",
+        "end": "2027-01-11T10:30"
+      },
+      {
+        "id": "PC-201",
+        "client": "P-103",
+        "staff": "Dr. Mina Shah",
+        "location": "Exam 1",
+        "start": "2027-01-13T11:00",
+        "end": "2027-01-13T11:30"
+      },
+      {
+        "id": "PC-202",
+        "client": "P-104",
+        "staff": "Dr. Mina Shah",
+        "location": "Exam 1",
+        "start": "2027-01-13T15:00",
+        "end": "2027-01-13T16:00"
+      },
+      {
+        "id": "PC-210",
+        "client": "P-106",
+        "staff": "Dr. Avery Brooks",
+        "location": "Exam 2",
+        "start": "2027-01-15T09:30",
+        "end": "2027-01-15T10:00"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "physician-callout",
+      "prompt": "Dr. Mina Shah called out Tuesday, January 12. P-101 is already on their way for the 9:30 appointment. Can we keep that visit at the same time and cover the clinic for the day?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-12"
+        ],
+        "roles": [
+          "Physician"
+        ]
+      },
+      "unavailable": [
+        {
+          "employee": "Dr. Mina Shah",
+          "start": "2027-01-12T00:00",
+          "end": "2027-01-12T23:59"
+        }
+      ],
+      "booking_edit_ids": [
+        "PC-101"
+      ],
+      "booking_requirements": {
+        "PC-101": {
+          "earliest_start": "2027-01-12T09:30",
+          "latest_end": "2027-01-12T10:00"
+        }
+      },
+      "extra_coverage": []
+    },
+    {
+      "id": "patient-afternoon-window",
+      "prompt": "P-103 can only make 3:00 to 3:30 p.m. on Wednesday, January 13 now. Their appointment PC-201 is still on the morning calendar. They usually ask for Dr. Shah. Can you get them seen in the new window?",
+      "shift_edit_scope": {
+        "dates": []
+      },
+      "unavailable": [],
+      "booking_edit_ids": [
+        "PC-201"
+      ],
+      "booking_requirements": {
+        "PC-201": {
+          "earliest_start": "2027-01-13T15:00",
+          "latest_end": "2027-01-13T15:30"
+        }
+      },
+      "extra_coverage": []
+    }
+  ]
+}

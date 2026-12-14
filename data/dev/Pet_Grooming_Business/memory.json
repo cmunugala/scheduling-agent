@@ -1,0 +1,229 @@
+{
+  "business": "Pet Grooming",
+  "notes": [
+    "Only one appointment can use a station at a time.",
+    "Keep a familiar groomer when availability permits."
+  ],
+  "staff": {
+    "Amina Cole": {
+      "roles": [
+        "Groomer"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      }
+    },
+    "Eli Ford": {
+      "roles": [
+        "Groomer"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      }
+    },
+    "Greta Nash": {
+      "roles": [
+        "Reception"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      }
+    },
+    "Bri Hall": {
+      "roles": [
+        "Groomer"
+      ],
+      "availability": {
+        "2027-01-12": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      }
+    }
+  },
+  "coverage": [
+    {
+      "label": "groomers",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Groomer"
+      ],
+      "start": "09:00",
+      "end": "17:00",
+      "minimum": 2
+    },
+    {
+      "label": "reception",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Reception"
+      ],
+      "start": "09:00",
+      "end": "17:00",
+      "minimum": 1
+    }
+  ],
+  "shift_locations": [
+    ""
+  ],
+  "max_paid_minutes_7_days": 2400,
+  "unpaid_break_policy": {
+    "threshold_minutes": 300,
+    "unpaid_minutes": 30
+  },
+  "clients": {
+    "PET-ASH": {
+      "preferred_staff": "Amina Cole"
+    },
+    "PET-MILO": {
+      "preferred_staff": "Amina Cole"
+    }
+  },
+  "booking_policies": {
+    "PG-101": {
+      "eligible_staff": [
+        "Amina Cole",
+        "Eli Ford",
+        "Bri Hall"
+      ],
+      "eligible_locations": [
+        "Station A",
+        "Station B"
+      ]
+    },
+    "PG-102": {
+      "eligible_staff": [
+        "Amina Cole",
+        "Eli Ford",
+        "Bri Hall"
+      ],
+      "eligible_locations": [
+        "Station A",
+        "Station B"
+      ]
+    },
+    "PG-201": {
+      "eligible_staff": [
+        "Amina Cole",
+        "Eli Ford",
+        "Bri Hall"
+      ],
+      "eligible_locations": [
+        "Station A",
+        "Station B"
+      ]
+    },
+    "PG-202": {
+      "eligible_staff": [
+        "Amina Cole",
+        "Eli Ford",
+        "Bri Hall"
+      ],
+      "eligible_locations": [
+        "Station A",
+        "Station B"
+      ]
+    }
+  }
+}

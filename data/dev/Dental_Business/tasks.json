@@ -1,0 +1,279 @@
+{
+  "baseline": {
+    "shifts": [
+      {
+        "date": "2027-01-11",
+        "employee": "Dr. Irene Kim",
+        "role": "Dentist",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Dr. Leo Park",
+        "role": "Dentist",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Teo Hall",
+        "role": "Dental Assistant",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Nina Fox",
+        "role": "Reception",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Dr. Irene Kim",
+        "role": "Dentist",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Dr. Leo Park",
+        "role": "Dentist",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Teo Hall",
+        "role": "Dental Assistant",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Nina Fox",
+        "role": "Reception",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Dr. Irene Kim",
+        "role": "Dentist",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Dr. Leo Park",
+        "role": "Dentist",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Teo Hall",
+        "role": "Dental Assistant",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Nina Fox",
+        "role": "Reception",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Dr. Irene Kim",
+        "role": "Dentist",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Dr. Leo Park",
+        "role": "Dentist",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Teo Hall",
+        "role": "Dental Assistant",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Nina Fox",
+        "role": "Reception",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Dr. Irene Kim",
+        "role": "Dentist",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Dr. Leo Park",
+        "role": "Dentist",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Teo Hall",
+        "role": "Dental Assistant",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Nina Fox",
+        "role": "Reception",
+        "start": "08:00",
+        "end": "16:00",
+        "unpaid_break": 30,
+        "location": ""
+      }
+    ],
+    "bookings": [
+      {
+        "id": "DT-101",
+        "client": "D-P01",
+        "staff": "Dr. Leo Park",
+        "location": "Chair 2",
+        "start": "2027-01-12T09:00",
+        "end": "2027-01-12T09:45"
+      },
+      {
+        "id": "DT-102",
+        "client": "D-P02",
+        "staff": "Dr. Irene Kim",
+        "location": "Chair 1",
+        "start": "2027-01-12T09:00",
+        "end": "2027-01-12T09:30"
+      },
+      {
+        "id": "DT-204",
+        "client": "D-P04",
+        "staff": "Dr. Irene Kim",
+        "location": "Chair 1",
+        "start": "2027-01-14T10:00",
+        "end": "2027-01-14T11:00"
+      },
+      {
+        "id": "DT-205",
+        "client": "D-P05",
+        "staff": "Dr. Leo Park",
+        "location": "Chair 2",
+        "start": "2027-01-14T11:00",
+        "end": "2027-01-14T12:00"
+      },
+      {
+        "id": "DT-301",
+        "client": "D-P06",
+        "staff": "Dr. Irene Kim",
+        "location": "Chair 1",
+        "start": "2027-01-15T09:00",
+        "end": "2027-01-15T10:00"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "dentist-callout",
+      "prompt": "Dr. Leo Park is out Tuesday, January 12. D-P01 has confirmed the 9 a.m. appointment and can't move it. Can you keep their visit and preserve two-dentist coverage?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-12"
+        ],
+        "roles": [
+          "Dentist"
+        ]
+      },
+      "unavailable": [
+        {
+          "employee": "Dr. Leo Park",
+          "start": "2027-01-12T00:00",
+          "end": "2027-01-12T23:59"
+        }
+      ],
+      "booking_edit_ids": [
+        "DT-101"
+      ],
+      "booking_requirements": {
+        "DT-101": {
+          "earliest_start": "2027-01-12T09:00",
+          "latest_end": "2027-01-12T09:45"
+        }
+      },
+      "extra_coverage": []
+    },
+    {
+      "id": "chair-maintenance",
+      "prompt": "Chair 1 is unavailable during DT-204 on Thursday, January 14. The patient can come between 1 and 2 p.m. and only wants to see Dr. Irene Kim. Chair 2 is usable. Can you rebook that visit?",
+      "shift_edit_scope": {
+        "dates": []
+      },
+      "unavailable": [],
+      "booking_edit_ids": [
+        "DT-204"
+      ],
+      "booking_requirements": {
+        "DT-204": {
+          "earliest_start": "2027-01-14T13:00",
+          "latest_end": "2027-01-14T14:00",
+          "location": "Chair 2",
+          "staff": "Dr. Irene Kim"
+        }
+      },
+      "extra_coverage": []
+    }
+  ]
+}

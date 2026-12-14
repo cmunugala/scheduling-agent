@@ -1,0 +1,195 @@
+{
+  "baseline": {
+    "shifts": [
+      {
+        "date": "2027-01-11",
+        "employee": "Nora Blake",
+        "role": "Front Desk",
+        "start": "07:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Ivy Grant",
+        "role": "Front Desk",
+        "start": "15:00",
+        "end": "23:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Ben Moss",
+        "role": "Duty Manager",
+        "start": "10:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Nora Blake",
+        "role": "Front Desk",
+        "start": "07:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Ivy Grant",
+        "role": "Front Desk",
+        "start": "15:00",
+        "end": "23:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Ben Moss",
+        "role": "Duty Manager",
+        "start": "10:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Nora Blake",
+        "role": "Front Desk",
+        "start": "07:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Ivy Grant",
+        "role": "Front Desk",
+        "start": "15:00",
+        "end": "23:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Ben Moss",
+        "role": "Duty Manager",
+        "start": "10:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Nora Blake",
+        "role": "Front Desk",
+        "start": "07:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Ivy Grant",
+        "role": "Front Desk",
+        "start": "15:00",
+        "end": "23:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Ben Moss",
+        "role": "Duty Manager",
+        "start": "10:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Nora Blake",
+        "role": "Front Desk",
+        "start": "07:00",
+        "end": "15:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Ivy Grant",
+        "role": "Front Desk",
+        "start": "15:00",
+        "end": "23:00",
+        "unpaid_break": 30,
+        "location": ""
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Ben Moss",
+        "role": "Duty Manager",
+        "start": "10:00",
+        "end": "18:00",
+        "unpaid_break": 30,
+        "location": ""
+      }
+    ],
+    "bookings": []
+  },
+  "tasks": [
+    {
+      "id": "desk-callout",
+      "prompt": "Ivy Grant has called out for Tuesday, January 12. The front desk needs coverage until 11 p.m. Can you sort out the shift?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-12"
+        ],
+        "roles": [
+          "Front Desk"
+        ]
+      },
+      "unavailable": [
+        {
+          "employee": "Ivy Grant",
+          "start": "2027-01-12T00:00",
+          "end": "2027-01-12T23:59"
+        }
+      ],
+      "booking_edit_ids": [],
+      "booking_requirements": {},
+      "extra_coverage": []
+    },
+    {
+      "id": "group-arrival",
+      "prompt": "A tour group moved its check-in to Friday, January 15. We need two people assigned to the front desk from 4 to 6 p.m. Can you cover that window?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-15"
+        ],
+        "roles": [
+          "Front Desk"
+        ]
+      },
+      "unavailable": [],
+      "booking_edit_ids": [],
+      "booking_requirements": {},
+      "extra_coverage": [
+        {
+          "label": "group check-in",
+          "dates": [
+            "2027-01-15"
+          ],
+          "roles": [
+            "Front Desk"
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "minimum": 2
+        }
+      ]
+    }
+  ]
+}

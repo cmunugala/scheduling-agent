@@ -1,0 +1,318 @@
+{
+  "business": "Primary Care",
+  "notes": [
+    "Keep booked visits on the affected day when possible.",
+    "Each patient can see only clinicians on their fictional plan.",
+    "A preferred clinician is a preference unless a patient explicitly requires them."
+  ],
+  "staff": {
+    "Dr. Mina Shah": {
+      "roles": [
+        "Physician"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ]
+      }
+    },
+    "Dr. Avery Brooks": {
+      "roles": [
+        "Physician"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ]
+      }
+    },
+    "Kira James": {
+      "roles": [
+        "Medical Assistant"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ]
+      }
+    },
+    "Jo Lin": {
+      "roles": [
+        "Front Desk"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ]
+      }
+    },
+    "Dr. Noor Flores": {
+      "roles": [
+        "Physician"
+      ],
+      "availability": {
+        "2027-01-12": [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ]
+      }
+    }
+  },
+  "coverage": [
+    {
+      "label": "Physician",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Physician"
+      ],
+      "start": "08:30",
+      "end": "17:00",
+      "minimum": 1
+    },
+    {
+      "label": "Medical Assistant",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Medical Assistant"
+      ],
+      "start": "08:30",
+      "end": "17:00",
+      "minimum": 1
+    },
+    {
+      "label": "Front Desk",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Front Desk"
+      ],
+      "start": "08:30",
+      "end": "17:00",
+      "minimum": 1
+    }
+  ],
+  "shift_locations": [
+    ""
+  ],
+  "max_paid_minutes_7_days": 2400,
+  "unpaid_break_policy": {
+    "threshold_minutes": 300,
+    "unpaid_minutes": 30
+  },
+  "insurance_plans": {
+    "Harbor Select": [
+      "Dr. Mina Shah",
+      "Dr. Noor Flores"
+    ],
+    "Maple PPO": [
+      "Dr. Mina Shah",
+      "Dr. Avery Brooks",
+      "Dr. Noor Flores"
+    ]
+  },
+  "clients": {
+    "P-101": {
+      "insurance_plan": "Harbor Select",
+      "preferred_staff": "Dr. Mina Shah"
+    },
+    "P-103": {
+      "insurance_plan": "Maple PPO",
+      "preferred_staff": "Dr. Mina Shah"
+    }
+  },
+  "booking_policies": {
+    "PC-101": {
+      "eligible_staff": [
+        "Dr. Mina Shah",
+        "Dr. Avery Brooks",
+        "Dr. Noor Flores"
+      ],
+      "eligible_locations": [
+        "Exam 1",
+        "Exam 2"
+      ]
+    },
+    "PC-102": {
+      "eligible_staff": [
+        "Dr. Mina Shah",
+        "Dr. Avery Brooks",
+        "Dr. Noor Flores"
+      ],
+      "eligible_locations": [
+        "Exam 1",
+        "Exam 2"
+      ]
+    },
+    "PC-110": {
+      "eligible_staff": [
+        "Dr. Mina Shah",
+        "Dr. Avery Brooks",
+        "Dr. Noor Flores"
+      ],
+      "eligible_locations": [
+        "Exam 1",
+        "Exam 2"
+      ]
+    },
+    "PC-201": {
+      "eligible_staff": [
+        "Dr. Mina Shah",
+        "Dr. Avery Brooks",
+        "Dr. Noor Flores"
+      ],
+      "eligible_locations": [
+        "Exam 1",
+        "Exam 2"
+      ]
+    },
+    "PC-202": {
+      "eligible_staff": [
+        "Dr. Mina Shah",
+        "Dr. Avery Brooks",
+        "Dr. Noor Flores"
+      ],
+      "eligible_locations": [
+        "Exam 1",
+        "Exam 2"
+      ]
+    },
+    "PC-210": {
+      "eligible_staff": [
+        "Dr. Mina Shah",
+        "Dr. Avery Brooks",
+        "Dr. Noor Flores"
+      ],
+      "eligible_locations": [
+        "Exam 1",
+        "Exam 2"
+      ]
+    }
+  }
+}

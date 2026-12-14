@@ -1,0 +1,306 @@
+{
+  "business": "Dental",
+  "notes": [
+    "Two dentists are scheduled during clinical hours. Each chair holds one patient at a time.",
+    "Keep the same patient and visit duration when moving an appointment."
+  ],
+  "staff": {
+    "Dr. Irene Kim": {
+      "roles": [
+        "Dentist"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      }
+    },
+    "Dr. Leo Park": {
+      "roles": [
+        "Dentist"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      }
+    },
+    "Teo Hall": {
+      "roles": [
+        "Dental Assistant"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      }
+    },
+    "Nina Fox": {
+      "roles": [
+        "Reception"
+      ],
+      "availability": {
+        "2027-01-11": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-12": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-13": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-14": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "2027-01-15": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      }
+    },
+    "Dr. Jun Bell": {
+      "roles": [
+        "Dentist"
+      ],
+      "availability": {
+        "2027-01-12": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      }
+    }
+  },
+  "coverage": [
+    {
+      "label": "dentists",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Dentist"
+      ],
+      "start": "08:00",
+      "end": "16:00",
+      "minimum": 2
+    },
+    {
+      "label": "dental assistant",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Dental Assistant"
+      ],
+      "start": "08:00",
+      "end": "16:00",
+      "minimum": 1
+    },
+    {
+      "label": "reception",
+      "dates": [
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "roles": [
+        "Reception"
+      ],
+      "start": "08:00",
+      "end": "16:00",
+      "minimum": 1
+    }
+  ],
+  "shift_locations": [
+    ""
+  ],
+  "max_paid_minutes_7_days": 2400,
+  "unpaid_break_policy": {
+    "threshold_minutes": 300,
+    "unpaid_minutes": 30
+  },
+  "insurance_plans": {
+    "Spring Dental": [
+      "Dr. Leo Park",
+      "Dr. Jun Bell"
+    ],
+    "Aster Dental": [
+      "Dr. Irene Kim",
+      "Dr. Leo Park",
+      "Dr. Jun Bell"
+    ]
+  },
+  "clients": {
+    "D-P01": {
+      "insurance_plan": "Spring Dental",
+      "preferred_staff": "Dr. Leo Park"
+    },
+    "D-P04": {
+      "insurance_plan": "Aster Dental",
+      "preferred_staff": "Dr. Irene Kim"
+    }
+  },
+  "booking_policies": {
+    "DT-101": {
+      "eligible_staff": [
+        "Dr. Irene Kim",
+        "Dr. Leo Park",
+        "Dr. Jun Bell"
+      ],
+      "eligible_locations": [
+        "Chair 1",
+        "Chair 2"
+      ]
+    },
+    "DT-102": {
+      "eligible_staff": [
+        "Dr. Irene Kim",
+        "Dr. Leo Park",
+        "Dr. Jun Bell"
+      ],
+      "eligible_locations": [
+        "Chair 1",
+        "Chair 2"
+      ]
+    },
+    "DT-204": {
+      "eligible_staff": [
+        "Dr. Irene Kim",
+        "Dr. Leo Park",
+        "Dr. Jun Bell"
+      ],
+      "eligible_locations": [
+        "Chair 1",
+        "Chair 2"
+      ]
+    },
+    "DT-205": {
+      "eligible_staff": [
+        "Dr. Irene Kim",
+        "Dr. Leo Park",
+        "Dr. Jun Bell"
+      ],
+      "eligible_locations": [
+        "Chair 1",
+        "Chair 2"
+      ]
+    },
+    "DT-301": {
+      "eligible_staff": [
+        "Dr. Irene Kim",
+        "Dr. Leo Park",
+        "Dr. Jun Bell"
+      ],
+      "eligible_locations": [
+        "Chair 1",
+        "Chair 2"
+      ]
+    }
+  }
+}

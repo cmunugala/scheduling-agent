@@ -1,0 +1,196 @@
+{
+  "baseline": {
+    "shifts": [
+      {
+        "date": "2027-01-11",
+        "employee": "Drew Hall",
+        "role": "Cleaner",
+        "start": "17:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Westpoint Offices"
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Lena Fox",
+        "role": "Cleaner",
+        "start": "17:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Westpoint Offices"
+      },
+      {
+        "date": "2027-01-11",
+        "employee": "Sam Cruz",
+        "role": "Cleaner",
+        "start": "18:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Parkside Annex"
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Drew Hall",
+        "role": "Cleaner",
+        "start": "17:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Westpoint Offices"
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Lena Fox",
+        "role": "Cleaner",
+        "start": "17:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Westpoint Offices"
+      },
+      {
+        "date": "2027-01-12",
+        "employee": "Sam Cruz",
+        "role": "Cleaner",
+        "start": "18:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Parkside Annex"
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Drew Hall",
+        "role": "Cleaner",
+        "start": "17:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Westpoint Offices"
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Lena Fox",
+        "role": "Cleaner",
+        "start": "17:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Westpoint Offices"
+      },
+      {
+        "date": "2027-01-13",
+        "employee": "Sam Cruz",
+        "role": "Cleaner",
+        "start": "18:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Parkside Annex"
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Drew Hall",
+        "role": "Cleaner",
+        "start": "17:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Westpoint Offices"
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Lena Fox",
+        "role": "Cleaner",
+        "start": "17:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Westpoint Offices"
+      },
+      {
+        "date": "2027-01-14",
+        "employee": "Sam Cruz",
+        "role": "Cleaner",
+        "start": "18:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Parkside Annex"
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Drew Hall",
+        "role": "Cleaner",
+        "start": "17:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Westpoint Offices"
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Lena Fox",
+        "role": "Cleaner",
+        "start": "17:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Westpoint Offices"
+      },
+      {
+        "date": "2027-01-15",
+        "employee": "Sam Cruz",
+        "role": "Cleaner",
+        "start": "18:00",
+        "end": "21:00",
+        "unpaid_break": 0,
+        "location": "Parkside Annex"
+      }
+    ],
+    "bookings": []
+  },
+  "tasks": [
+    {
+      "id": "crew-callout",
+      "prompt": "Lena Fox won't be in Tuesday, January 12. Westpoint requires two cleaners on site from 5 to 9 p.m. Can you repair Tuesday's crew schedule?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-12"
+        ],
+        "roles": [
+          "Cleaner"
+        ]
+      },
+      "unavailable": [
+        {
+          "employee": "Lena Fox",
+          "start": "2027-01-12T00:00",
+          "end": "2027-01-12T23:59"
+        }
+      ],
+      "booking_edit_ids": [],
+      "booking_requirements": {},
+      "extra_coverage": []
+    },
+    {
+      "id": "annex-deep-clean",
+      "prompt": "Parkside Annex added a deep clean Friday, January 15. It needs two cleaners on site from 6 to 8 p.m. and Westpoint needs its regular crew. Can you adjust Friday?",
+      "shift_edit_scope": {
+        "dates": [
+          "2027-01-15"
+        ],
+        "roles": [
+          "Cleaner"
+        ]
+      },
+      "unavailable": [],
+      "booking_edit_ids": [],
+      "booking_requirements": {},
+      "extra_coverage": [
+        {
+          "label": "Parkside deep clean",
+          "dates": [
+            "2027-01-15"
+          ],
+          "roles": [
+            "Cleaner"
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "minimum": 2,
+          "location": "Parkside Annex"
+        }
+      ]
+    }
+  ]
+}
